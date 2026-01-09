@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Participants List</title>
+</head>
+<body>
+
+<h2>Registered Participants</h2>
+
+<table border="1">
+<tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Dance Style</th>
+    <th>Phone</th>
+    <th>Email</th>
+</tr>
+
+{% for p in participants %}
+<tr>
+    <td>{{p[0]}}</td>
+    <td>{{p[1]}}</td>
+    <td>{{p[2]}}</td>
+    <td>{{p[3]}}</td>
+    <td>{{p[4]}}</td>
+    <td>{{p[5]}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>
